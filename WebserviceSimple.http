@@ -1,0 +1,11 @@
+@WebServiceHardcodedUser_HostAddress = https://localhost:5001
+
+Send request | Debug
+GET {{WebServiceHardcodedUser_HostAddress}}/api/v2/movies
+Accept : application/json
+Authorization:Testing
+
+
+GET {{WebServiceHardcodedUser_HostAddress}}/api/v2/movies/tt0325710
+Accept : application/json
+Authorization:Testing

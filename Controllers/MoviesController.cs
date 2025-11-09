@@ -27,17 +27,21 @@ namespace MovieBackend.Controllers
             // var result = titles.Select(t => new MovieDto
             // {
             //     Title = t.PrimaryTitle,
-            
+
             // }).ToList();
 
             return Ok(titles);
         }
     }
 
+
+
     internal class MovieContext
     {
     }
 }
+
+
 
 //         [HttpGet]
 //         public async Task<IActionResult> GetMovies([FromQuery] int page = 1, [FromQuery] int pageSize = 10)

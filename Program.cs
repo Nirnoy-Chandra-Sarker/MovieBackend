@@ -31,3 +31,19 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
 app.Run();
+
+//Configure the HTTP request pipeline
+// if (app.Environment.IsDevelopment())
+// {
+// 	app.UseSwagger();
+// 	app.UseSwaggerUI();
+// }
+
+// app.UserHttpsRedirection();
+
+// app.UseAuth();
+
+// //app.UseAuthorization();
+
+// app.MapControllers();
+// app.Run();
