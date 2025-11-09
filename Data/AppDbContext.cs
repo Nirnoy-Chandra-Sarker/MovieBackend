@@ -42,6 +42,7 @@ namespace MovieBackend.Data
 
                   TitleConfig.MakeConfig(modelBuilder);
                   PersonConfig.MakeConfig(modelBuilder);
+                  UserConfig.MakeConfig(modelBuilder);
 
             // User
 
@@ -146,12 +147,12 @@ namespace MovieBackend.Data
             
 
             // TitleType
-            // modelBuilder.Entity<TitleType>(entity =>
-            // {
-            //     entity.ToTable("title_type", "public");
-            //     entity.HasKey(tt => tt.TitleTypeId);
-            //     entity.Property(tt => tt.TitleTypeId).HasMaxLength(20).IsRequired();
-            // });
+            //  modelBuilder.Entity<TitleType>(entity =>
+            //  {
+            // //     entity.ToTable("title_type", "public");
+            //      entity.HasKey(tt => tt.TitleTypeId);
+            // //     entity.Property(tt => tt.TitleTypeId).HasMaxLength(20).IsRequired();
+            //  });
 
             // TitleAka
             // modelBuilder.Entity<TitleAka>(entity =>

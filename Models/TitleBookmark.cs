@@ -2,6 +2,8 @@ namespace MovieBackend.Models
 {
     public class TitleBookmark
     {
+                public int id { get; set; }
+
         public string Username { get; set; }
         public string TitleId { get; set; }
 

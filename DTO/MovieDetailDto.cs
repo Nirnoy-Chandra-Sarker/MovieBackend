@@ -7,7 +7,7 @@ namespace MovieBackend.DTOs
         public string Url { get; set; } 
         
         public string? OriginalTitle { get; set; } 
-        public bool? IsAdult { get; set; } 
+        public string? IsAdult { get; set; } 
         public int? Year { get; set; } 
         public int? EndYear { get; set; } 
         public int? RuntimeMinutes { get; set; }

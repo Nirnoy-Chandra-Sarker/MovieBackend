@@ -8,7 +8,10 @@ namespace MovieBackend.Models
        // public string TitleTypeId { get; set; }
         public string PrimaryTitle { get; set; }
         public string OriginalTitle { get; set; }
-        // public bool? IsAdult { get; set; }
+        public string TitleTypeId { get; set; }
+
+
+         public string? IsAdult { get; set; }
         // public string StartYear { get; set; }
         // public string EndYear { get; set; }
         // public int? RuntimeMinutes { get; set; }

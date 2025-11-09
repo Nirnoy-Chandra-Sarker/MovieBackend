@@ -11,13 +11,13 @@ public class TitleConfig
             {
                 entity.ToTable("title", "public");
                 entity.HasKey(e => e.TitleId);
-                  entity.Property(e => e.TitleId).HasColumnName("title_id");
+                entity.Property(e => e.TitleId).HasColumnName("title_id");
                 entity.Property(e => e.PrimaryTitle).HasColumnName("primary_title");
-                  entity.Property(e => e.PrimaryTitle).HasColumnName("primary_title");
 
                 //     entity.Property(e => e.PrimaryTitle).IsRequired();
                 entity.Property(e => e.OriginalTitle).HasColumnName("original_title");
-            //     entity.Property(e => e.TitleTypeId).HasMaxLength(20);
+                entity.Property(e => e.TitleTypeId).HasColumnName("title_type_id");
+                entity.Property(e => e.IsAdult).HasColumnName("is_adult");
             //     entity.Property(e => e.IsAdult);
             //     entity.Property(e => e.StartYear).HasColumnType("char(4)");
             //     entity.Property(e => e.EndYear).HasColumnType("char(4)");

@@ -4,6 +4,8 @@ namespace MovieBackend.Models
 {
     public class SearchHistory
     {
+                public int id { get; set; }
+
         public int SearchId { get; set; }            // Primary key
         public string Username { get; set; }         // FK to User
         public DateTime? Timestamp { get; set; }     // Default now()

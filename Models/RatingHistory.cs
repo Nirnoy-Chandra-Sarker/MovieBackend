@@ -4,6 +4,8 @@ namespace MovieBackend.Models
 {
     public class RatingHistory
     {
+                public int id { get; set; }
+
         public int RatingId { get; set; }
         public string Username { get; set; }
         public string TitleId { get; set; }
